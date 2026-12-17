@@ -17,7 +17,7 @@ I’m a passionate developer who truly loves what I do. I’m always pushing mys
 
 <div align="center">
   <a href="https://lumi-note.vercel.app" title="Visit the lumi site">
-    <img alt="lumi: a markdown note with a collaborator's cursor and the sync dot" src="https://github.com/ViniZap4/lumi-site/blob/main/public/og.png?raw=true" width="760">
+    <img alt="lumi: a markdown note with a collaborator's cursor and the sync dot" src="https://github.com/ViniZap4/vinizap4/blob/main/assets/images/lumi-banner-en.png?raw=true" width="760">
   </a>
   <p><b>lumi</b> is a local-first note-taking system in markdown, with live collaboration on your own server and apps for the web, the Mac and the terminal.</p>
   <p>
