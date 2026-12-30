@@ -1,15 +1,17 @@
 <h1 align="center">Hi there, I'm Vinicius! 👋</h1>
-<h3 align="center">Computer Scientist | Front-End | Mobile & Game Development Enthusiast</h3>
+<h3 align="center">React · React Native · TypeScript · Svelte · Go · Swift</h3>
 
 ## About Me
 
 <a href="https://vinicius.zapala.pro" title="Visit my personal site">
-  <img alt="Animated Developer" align="right" width="380" src="https://github.com/ViniZap4/vinizap4/blob/main/assets/gifs/vinizap.gif?raw=true">
+  <img alt="Particles that gather into VZ, a code tag and the word lumi" align="right" width="380" src="https://github.com/ViniZap4/vinizap4/blob/main/assets/gifs/vinizap-loop.gif?raw=true">
 </a>
 
-I’m a passionate developer who truly loves what I do. I’m always pushing myself to improve and learn, constantly exploring new horizons and challenging myself to build innovative solutions. Whether I’m crafting immersive digital experiences or experimenting with emerging ideas, I thrive on transforming creative visions into reality and growing with every project.
+I'm a developer from São Paulo. Since 2023 I've worked at Vereda Educação on its ERP, mobile app, website and design system, with React, React Native, TypeScript and SvelteKit.
 
-<a href="mailto:vinicius@zapala.pro">📧 vinicius@zapala.pro</a> | <a href="https://vinicius.zapala.pro" target="_blank">🌐 vinicius.zapala.pro</a>
+In my free time I build lumi, an open source note-taking app: the web client in Svelte, the server in Go and PostgreSQL, the Mac app in SwiftUI and the terminal app in Go.
+
+<a href="mailto:vinicius@zapala.pro">📧 vinicius@zapala.pro</a> | <a href="https://vinicius.zapala.pro" target="_blank">🌐 vinicius.zapala.pro</a> | <a href="https://www.linkedin.com/in/vinicius-zapala-dos-santos/" target="_blank">💼 LinkedIn</a>
 
 <br clear="both">
 
@@ -31,6 +33,14 @@ I’m a passionate developer who truly loves what I do. I’m always pushing mys
 
 <table>
   <tr>
+    <td width="30%"><b>lumi-server</b></td>
+    <td>
+      The Go server behind lumi, with live collaboration over WebSocket, PostgreSQL, SSO and MFA.
+      <br>
+      <a href="https://github.com/ViniZap4/lumi-server">Repository</a>
+    </td>
+  </tr>
+  <tr>
     <td width="30%"><b>ControlDeck</b></td>
     <td>
       A native macOS app to manage game controllers, with a live input viewer, button remapper, and rumble, gyro and latency tools.
@@ -41,7 +51,7 @@ I’m a passionate developer who truly loves what I do. I’m always pushing mys
   <tr>
     <td width="30%"><b>Dev Nook</b></td>
     <td>
-      A dynamic platform where developers explore shortcuts, analytics, and useful apps.
+      A platform for developers with git repositories, issues and projects. Currently paused.
       <br>
       <a href="https://github.com/ViniZap4/dev-nook">Repository</a>
     </td>
